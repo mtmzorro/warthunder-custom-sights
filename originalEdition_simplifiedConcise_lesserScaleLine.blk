@@ -1,0 +1,78 @@
+crosshairDistHorSizeAdditional:p2=0.0045, 0.0025
+crosshairHorVertSize:p2=0.4, 0.2
+crosshairDistHorSizeMain:p2=0, 0
+
+rangefinderProgressBarColor1:c=239, 48, 56, 64
+rangefinderProgressBarColor2:c=0, 0, 0, 0
+
+rangefinderHorizontalOffset:r=5.0
+rangefinderVerticalOffset:r=6.0
+rangefinderTextScale:r=0.7
+
+drawDistanceCorrection:b=yes
+drawCentralLineVert:b=no
+drawCentralLineHorz:b=no
+
+crosshairColor:c = 0,255,0
+crosshairLightColor:c = 0,255,0
+
+
+matchExpClass {
+  exp_tank :b = yes
+  exp_heavy_tank:b = yes
+  exp_tank_destroyer :b = yes
+  exp_SPAA :b = yes
+}
+
+
+    lineSizeMult:r = 1
+    fontSizeMult:r = 0.85
+    distanceCorrectionPos:p2=-0.145, 0.027
+
+
+
+crosshair_distances{
+
+    	//distance {distance:p3 = 200, 0, 0; }
+    	distance { textPos:p2 = 0.1405, 0; distance:p3 = 400, 4, 0; }
+    	//distance { distance:p3 = 600, 0, 0; }
+    	distance { textPos:p2 = 0.1405, 0; distance:p3 = 800, 8, 0; }
+    	//distance { distance:p3 = 1000, 0, 0; }
+    	distance { textPos:p2 = 0.1405, 0; distance:p3 = 1200, 12, 0; }
+    	//distance { distance:p3 = 1400, 0, 0; }
+    	distance { textPos:p2 = 0.1405, 0; distance:p3 = 1600, 16, 0; }
+    	distance { textPos:p2 = 0.1405, 0; distance:p3 = 2000, 20, 0; }
+    	distance { distance:p3 = 4000, 0, 0; }
+   	distance { distance:p3 = 99999, 0, 0; }
+}
+
+    // �������� �� �������������� ����� �������:
+
+crosshair_hor_ranges{}
+
+    // ��������� ������������ �����: �� ������
+
+drawLines{
+    //line r        star_x   star_y  end_x end_y  
+    // sort line V
+
+    	line { line:p4 = -8.2,   0,   -8.2,   -0.3; thousandth:b = true; }
+    	line { line:p4 = -5.6,   0,   -5.6,   -0.3; thousandth:b = true; }
+    	line { line:p4 = -4.2,   0,   -4.2,   -0.3; thousandth:b = true; }
+
+    	line { line:p4 = 8.2,   0,   8.2,   -0.3; thousandth:b = true; }
+    	line { line:p4 = 5.6,   0,   5.6,   -0.3; thousandth:b = true; }
+    	line { line:p4 = 4.2,   0,   4.2,   -0.3; thousandth:b = true; }
+
+    // + line
+
+    	line { line:p4 = -400,   0,  0,  0; thousandth:b = true; }
+    	line { line:p4 = 0,   -400,  0,  0; thousandth:b = true; }
+    	line { line:p4 = 0,    400,  0,  0; thousandth:b = true; }
+    	line { line:p4 = 400,    0,  0,  0; thousandth:b = true; }
+
+    //0 line
+        line{line:p4=0.4, 0, 0.5, 0;move:b=yes;thousandth:b=yes;}
+        line{line:p4=-0.4, 0, -0.5, 0;move:b=yes;thousandth:b=yes;}
+
+}
