@@ -89,7 +89,7 @@ drawLines{
     line { line:p4 = 0, 7.97, 0, 9.98; thousandth:b = true; }
 
     // 0° 下坠刻度基线：两段随距离修正移动的短划
-    // 内端 0.2 千分（贴近纵向十字线但不接触，留约 0.12 千分间隙），外端 1.0
-    line{line:p4=0.2, 0, 1, 0;move:b=yes;thousandth:b=yes;}
-    line{line:p4=-0.2, 0, -1, 0;move:b=yes;thousandth:b=yes;}
+    // 内端 0.3 千分（贴近纵向十字线但不接触），外端 1
+    line{line:p4=0.3, 0, 1, 0;move:b=yes;thousandth:b=yes;}
+    line{line:p4=-0.3, 0, -1, 0;move:b=yes;thousandth:b=yes;}
 }
