@@ -257,3 +257,52 @@ git 历史里与现有文件相关的提交：
 - **改成别的载具**：`matchExpClass` 里加减 `exp_*` 即可，`exp_SPAA` 等类型都支持。
 
 改完记得进游戏对比，别只看文件。
+
+---
+
+## 9. 参考来源
+
+按用途分组。标「核对」的是整理文档时用来交叉验证的页面，不是造型设计的直接依据。
+
+### 9.1 仓库内文件
+
+- **`explain.blk`**（本仓库，无外链）：字段说明的主要来源。全局参数、测距、距离刻度表，
+  以及 `drawLines` / `drawCircles` / `drawTexts` / `drawQuads` 的字段名、取值和中文注释都来自这里。
+- **`SosnaU_ZeroScale*.blk`**（本仓库）：实际坐标、0° 标记造型，以及注释里的标定记录
+  （“同缩放预览下实测对齐”“尺寸已放大 1.7 倍”）。
+
+### 9.2 War Thunder 官方与社区文档
+
+- [User-made sighting reticles | War Thunder Wiki（英文）](https://wiki.warthunder.com/User-made_sighting_reticles)
+  —— 官方自定义瞄具说明。核对：`UserSights` / `all_tanks` / 载具 ID 子文件夹的目录约定、
+  千分制（`thousandth`）的用途、安装与切换步骤，以及 2.39 版本加入的游戏内瞄具自定义。
+- [Пользовательские прицелы | War Thunder Wiki（俄文）](https://wiki.warthunder.ru/cdk/creation_sight)
+  —— 官方参数表的俄文版本。核对：`thousandth:t` 的三种制式取值
+  `ussr`（1/6000）、`nato`（1/6400）、`real`（1/6283）。
+- [自定义瞄具 wiki 中文版](https://3794432.github.io/warthunder_custom_sighting_reticles/)
+  —— 上述官方页面的中文翻译。核对：术语（“瞄具准星”“瞄具界面设置”）和操作步骤的中文表述，
+  避免文档里出现自造词。
+- [WT Live – Sight by Leo0142](https://live.warthunder.com/post/1176567/ru/)
+  —— 社区瞄具作者的成品发布页。核对：社区通行的安装路径写法
+  （`production/UserSights/all_tanks`）和 `.blk` 分发方式。
+- [War Thunder 官方论坛 – How to use a custom sights folder](https://forum.warthunder.com/t/how-to-use-a-custom-sights-folder-is-it-normal-i-had-to-make-my-own/322393/12)
+  —— 玩家关于 `UserSights` 目录和 `all_tanks` 命名的讨论。核对：目录不存在时需要自建、
+  按载具 ID 或 `all_tanks` 分组的实际做法。
+
+### 9.3 Sosna-U 真机资料（造型背景）
+
+- [Das Panzerdetail – Geschichte der sowjetischen Panzerzielfernrohre, Teil 2](https://www.kotsch88.de/al_geschichte_zielfernrohre-Teil2.htm)
+  —— 记载 SOSNA-U 由白俄罗斯 PELENG 生产，在单一壳体内集成昼间通道、热成像通道、
+  激光测距和炮射导弹激光制导。用于确认“多通道瞄准镜”的背景描述。
+- [T-72 operators and variants（armor.wikisort.org）](https://armor.wikisort.org/tank/en/Tank/T-72_operators_and_variants)
+  —— 说明 PNM Sosna-U 是双轴稳定的全景多光谱瞄准镜，替代原来的 TPN-3-49。
+  用于确认型号定位和“全景 / 稳定”这两个特征。
+- [Army Recognition – T-72B3](https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/t-72b3-russia-uk)
+  —— 介绍 T-72B3 的 Sosna-U 多通道炮长镜与数字弹道计算机。用于核对
+  “瞄具配合弹道计算机使用”这一设计前提。
+
+### 9.4 使用说明
+
+- 这些资料只用于理解字段语义、安装方式和真机造型背景；最终坐标与尺寸以游戏内同倍率叠图对比为准，
+  没有直接照搬 wiki 示例里的数值。
+- 真机资料来自公开网页，内容可能随来源更新；引用时以链接页面当前内容为准。
