@@ -1,4 +1,8 @@
-# warThunderAim
+# warthunder-custom-sights
+
+![SosnaU_ZeroScale_Dashed.blk 游戏内效果](docs/images/sosnau-zeroscale-dashed.png)
+
+*游戏内截图：`SosnaU_ZeroScale_Dashed.blk`（0° 位置为左右各三段虚线）。*
 
 战争雷霆（War Thunder）地面载具自定义瞄具（`.blk`）。
 
